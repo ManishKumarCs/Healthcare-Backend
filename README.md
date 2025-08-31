@@ -2,6 +2,10 @@
 
 A Django REST Framework-based backend system for managing healthcare records with JWT authentication.
 
+##  Project Link
+
+[View the project on GitHub](https://github.com/ManishKumarCs/Healthcare-Backend)
+
 ## Features
 
 - JWT-based authentication system
